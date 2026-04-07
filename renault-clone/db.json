@@ -1,0 +1,133 @@
+{
+  "cars": [
+    {
+      "legacyId": "1",
+      "brand": "Renault",
+      "model": "Clio",
+      "description": "Elegantno i dinamično",
+      "extraDescription": "Renault Clio 2024 donosi osvežen i moderan dizajn s prepoznatljivim LED svetlima u obliku slova C. Unutrašnjost je unapređena kvalitetnim materijalima i velikim ekranom sa naprednim infotainment sistemom. Nudi benzinske, dizel i hibridne motore, uz odličnu kombinaciju ekonomičnosti i performansi.",
+      "price": 150,
+      "images": ["/slike/CLIO.jpg"]
+    },
+    {
+      "legacyId": "2",
+      "brand": "Renault",
+      "model": "Captur",
+      "description": "Prilagodljiv i moderan",
+      "extraDescription": "Renault Captur 2023 je kompaktni SUV koji se ističe atraktivnim izgledom i visokim nivoom personalizacije. Prostrana i funkcionalna unutrašnjost obogaćena je bezbednosnim tehnologijama poput automatskog kočenja. Hibridne verzije čine ga odličnim izborom za ekonomičniju i ekološku vožnju.",
+      "price": 350,
+      "images": ["/slike/CAPTUR.jpg"]
+    },
+    {
+      "legacyId": "3",
+      "brand": "Renault",
+      "model": "Austral",
+      "description": "Performanse i stil",
+      "extraDescription": "Renault Austral 2023 je elegantan SUV srednje veličine koji kombinuje moderan dizajn i naprednu tehnologiju. Kabina je opremljena digitalnom instrument tablom i velikim ekranom osetljivim na dodir. Austral nudi izbor hibridnih pogona, pružajući udobnu i ekonomičnu vožnju.",
+      "price": 300,
+      "images": ["/slike/AUSTRAL.jpg"]
+    },
+    {
+      "legacyId": "4",
+      "brand": "Renault",
+      "model": "Megane",
+      "description": "Privlačna i prefinjena limuzina",
+      "extraDescription": "Renault Megane GrandCoupé 2024 impresionira sofisticiranim dizajnom i aerodinamičnim oblikom. Unutrašnjost je prostrana i luksuzna, sa fokusom na udobnost i napredne vozačke asistencije. Pogonske opcije uključuju benzinske i hibridne motore za efikasnu i dugotrajnu vožnju.",
+      "price": 250,
+      "images": ["/slike/MEGANE.jpg"]
+    },
+    {
+      "legacyId": "5",
+      "brand": "Renault",
+      "model": "Rafale",
+      "description": "E-TECH HYBRID",
+      "extraDescription": "Renault Rafale 2024 je SUV kupe futurističkog dizajna s naglaskom na aerodinamiku. Unutrašnjost nudi luksuzne materijale, veliki zakrivljeni ekran i prilagodljivo ambijentalno osvetljenje. Hibridni pogoni donose impresivne performanse uz nisku potrošnju goriva.",
+      "price": 450,
+      "images": ["/slike/RAFALE.jpg"]
+    }
+  ],
+
+  "users": [
+    {
+      "name": "John Doe",
+      "email": "johndoe@mail.com",
+      "password": "password123",
+      "role": "user"
+    },
+    {
+      "name": "Jane Smith",
+      "email": "janesmith@mail.com",
+      "password": "mypassword",
+      "role": "user"
+    },
+    {
+      "name": "Milos Ristic",
+      "email": "milos@mail.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "name": "Dusan Stojiljkovic",
+      "email": "dufan@mail.com",
+      "password": "dufandufan",
+      "role": "user"
+    },
+    {
+      "name": "Mateja Stojanovic",
+      "email": "mata@mail.com",
+      "password": "123456789",
+      "role": "user"
+    },
+    {
+      "name": "Petar Petrovic",
+      "email": "perica@mail.com",
+      "password": "777777777",
+      "role": "user"
+    },
+    {
+      "name": "Dunja Jovanovic",
+      "email": "dunjaj@mail.com",
+      "password": "p@ssw0rd",
+      "role": "user"
+    }
+  ],
+
+  "ads": [
+    { "title": "Renault Clio – Promo", "carLegacyId": 1, "price": 150 },
+    { "title": "Renault Captur – Family", "carLegacyId": 2, "price": 350 },
+    { "title": "Renault Austral – Tech", "carLegacyId": 3, "price": 300 },
+    { "title": "Renault Megane – Sedan", "carLegacyId": 4, "price": 250 },
+    { "title": "Renault Rafale – E-Tech", "carLegacyId": 5, "price": 450 }
+  ],
+
+  "bookings": [],
+
+  "messages": [
+    {
+      "name": "Milos",
+      "email": "milos.test@gmail.com",
+      "message": "teestetdetsdgdsgsdgsd",
+      "date": "2025-04-17T19:46:43.783Z"
+    },
+    {
+      "name": "Pera",
+      "email": "pera.test@gmail.com",
+      "message": "asfsdgdfgasfsdgasasvdssg",
+      "date": "2025-04-17T19:48:58.502Z"
+    },
+    {
+      "name": "Petar",
+      "email": "petar@gmail.com",
+      "message": "Test test",
+      "date": "2025-04-24T10:47:34.076Z"
+    }
+  ],
+
+  "carousel": [
+    { "image": "/slike/hero-image1.jpg" },
+    { "image": "/slike/hero-image2.jpg" },
+    { "image": "/slike/hero-image3.jpg" },
+    { "image": "/slike/hero-image4.jpg" },
+    { "image": "/slike/hero-image5.jpg" }
+  ]
+}
